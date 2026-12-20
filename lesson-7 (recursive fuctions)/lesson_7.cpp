@@ -1,16 +1,23 @@
 #include <iostream>
 using namespace std;
 
-int f(int a){
-if (a>1) {
-    return a * f(a-1);
+int fakt(int a){
+ if (a<=1){
+    return 1;
 }
-return 1;
-}
+ return a*fakt(a-1);
+    }
 
-int main()
-{
-cout << f(7);
+int main () {
+int a;
+
+ cout << "A:";
+ cin >> a;
+
+ cout << "Faktoriyel sonucu:" << fakt(a) << endl;
+
+
+
 
     return 0;
 }
