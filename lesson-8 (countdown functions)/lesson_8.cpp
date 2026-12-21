@@ -1,15 +1,10 @@
 #include <iostream>
 using namespace std;
 
-void geriSayma(int a) {
-    if (a == 0) {
-        return;                // a sıfırsa dur
-    }
-    cout << a << " ";          // a'yı yaz
-    geriSayma(a - 1);          // a-1'den devam et
-}
+void degerdondurme (int degersiz) {
 
-int main() {
-    geriSayma(5);              // 5 4 3 2 1
-    return 0;
+    if (degersiz<0) {
+        cout <<    "Sure bitti.";
+    }
+    //Bu konuyu anlamadım.
 }
